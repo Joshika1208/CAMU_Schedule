@@ -1,5 +1,7 @@
 # Ex08 CAMU Schedule using Bootstrap
 ## Date:18/12/26
+## Name: JOSHIKA S
+## Reg No: 26006014
 
 ## AIM:
 To design a responsive and visually appealing CAMU Schedule using Bootstrap.
